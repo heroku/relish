@@ -5,7 +5,7 @@ version: 'v0.0.3'
 workflows:
     '.github/workflows/ci.yml':
         - 'actions/checkout@v7.0.1'
-        - 'ruby/setup-ruby@145243922b4465b78e04dd66294782c7de45901fa'
+        - 'ruby/setup-ruby@v1.345.0'
 dependencies:
     'actions/checkout@v7.0.1':
         ref: 'v7.0.1'
